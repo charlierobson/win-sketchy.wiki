@@ -45,6 +45,6 @@ A total of four pages are available to use. Flip between them with the buttons o
 * COPY
   * Copies the currently selected region ready for pasting.
 * LOAD
-  * Loads a text file representation of the current screen. See [[file-formats]] for the available formats.
+  * Loads data into the current screen. See [[file-formats]].
 * SAVE
-  * Saves the current screen as text. See [[file-formats]] for the available formats.
+  * Saves the current screen. See [[file-formats]].
