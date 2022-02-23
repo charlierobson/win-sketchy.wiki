@@ -1,5 +1,5 @@
 ### Sketchy file formats
-_sketchy_ supports a number of file formats for the saving and the loading. The V1.4 release contains a zip with examples of each format.
+_sketchy_ supports a number of file formats for the saving and the loading. [The V1.4 release](https://github.com/charlierobson/win-sketchy/releases/tag/V1.4) contains a zip with examples of each format.
 
 #### *.asm, *.txt
 For assembling into your project. They include the newline bytes so that it can be copied/blitted into the d-file directly. The newlines are aligned for easy editing if they aren't required. See the example below.
