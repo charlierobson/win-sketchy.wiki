@@ -40,9 +40,11 @@ A total of four pages are available to use. Flip between them with the buttons o
   * Clears the current screen.
 * FILL
   * Fills the current selection region with the selected character.
-* LOAD
-  * Loads a text file representation of the current screen. See this page for the format.
-* SAVE
-  * Saves the current screen as text. See this page for the format.
+* INVERT
+  * Inverts the current selection region.
 * COPY
   Copies the currently selected region ready for pasting.
+* LOAD
+  * Loads a text file representation of the current screen. See this page for the available formats.
+* SAVE
+  * Saves the current screen as text. See this page for the available formats.
