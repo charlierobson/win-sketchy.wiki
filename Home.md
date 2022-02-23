@@ -4,7 +4,6 @@ Download the zipfile of the [latest release](https://github.com/charlierobson/wi
 
 You should see something like this:
 
-[[/images/screenie.png|SCREENSHOT]]
 
 It's pretty simple to use. The controls are organised into 4 zones, clockwise from top left:
 * The D-FILE
