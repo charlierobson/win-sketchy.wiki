@@ -39,7 +39,7 @@ A total of four pages are available to use. Flip between them with the buttons o
 * CLS
   * Clears the current screen.
 * FILL
-  * Fills the current selection box with the currently selected character.
+  * Fills the current selection region with the selected character.
 * LOAD
   * Loads a text file representation of the current screen. See this page for the format.
 * SAVE
