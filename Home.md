@@ -26,11 +26,11 @@ Choose one of the editing modes here. They are:
 * BLOCK
   * Paint with sub-pixels. Left button plots pixels, right button unplots them.
 * SELECT
-  * Use the mouse to drag out a selection rectangle.
+  * Use the mouse to drag out a selection rectangle. The rectangle will subtly flash.
 * L (G)
   * Typewriter mode. Clicking the L button while it's selected will turn it to G mode and so on. In G mode you type inverted characters. The INS and DEL keys will insert or delete spaces at the cursor position. The cursor keys will (surprise!) move the cursor around.
 * PASTE
-  * Allows you to paste the contents of the copy buffer to the screen. Selecting this mode will show the copy buffer in the top left of the screen. Clicking the paste button again will change the paste mode between overwrite and merge. Drag it around with the left button to position it, then lock it in place with the right button. A new copy is automatically shown for repeat pasting operations. The copy region will have a red border so you can tell it's active. Change mode to exit.
+  * Allows you to paste the contents of the copy buffer to the screen. Selecting this mode will show the copy buffer in the top left of the screen. Drag it around with the left button to position it, then lock it in place with the right button. A new copy is automatically shown for repeat pasting operations. Clicking the paste button while already selected will change the paste mode between _overwrite_ and _merge_. The copy region will have a red border so you can tell it's active. Change mode to exit.
 
 ### Page Selection
 A total of four pages are available to use. Flip between them with the buttons on-screen or use f-keys 1-4.
