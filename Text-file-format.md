@@ -1,4 +1,9 @@
-This is the format of a sketchy text file. It is an assembler file for direct inclusion in your program, and it includes the newline bytes so that it can be copied into a d-file directly. The newlines are aligned for easy editing if they aren't required.
+This is the format of a sketchy text file. 
+
+24 lines of newline + 32 character codes, plus an additional newline.
+
+It is in an assembler format for direct inclusion in your program, and it includes the newline bytes so that it can be copied into a d-file directly. The newlines are aligned for easy editing if they aren't required.
+
 ```
 	.byte	$76,$81,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$82
 	.byte	$76,$80,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$80
