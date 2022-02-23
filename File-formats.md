@@ -1,9 +1,16 @@
-This is the format of a sketchy text file. 
+### Sketchy file formats
+_sketchy_ supports a number of file formats for the saving and the loading. The V1.4 release contains a zip with examples of each format.
 
-24 lines of newline + 32 character codes, plus an additional newline.
+#### *.asm, *.txt
+For assembling into your project. They include the newline bytes so that it can be copied/blitted into the d-file directly. The newlines are aligned for easy editing if they aren't required. See the example below.
 
-It is in an assembler format for direct inclusion in your program, and it includes the newline bytes so that it can be copied into a d-file directly. The newlines are aligned for easy editing if they aren't required.
+#### *.bin, *.raw
+These are binary dumps of the 768 (32*24) character bytes only. They are not suitable for direct blitting into a d-file. It are not advisable to blit this to the d-file as _bad things_ are be happening. You must [pay the toll to the troll](https://www.youtube.com/watch?v=Ufu-00KepLE).
 
+#### *.dfile
+You can blit this one to the d-file directly. It is a binary dump of the entire d-file, newlines and all.
+
+##### ASM example
 ```
 	.byte	$76,$81,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$82
 	.byte	$76,$80,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$80
