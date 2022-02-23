@@ -5,7 +5,7 @@ _sketchy_ supports a number of file formats for the saving and the loading. [The
 For assembling into your project. They include the newline bytes so that it can be copied/blitted into the d-file directly. The newlines are aligned for easy editing if they aren't required. See the example below.
 
 #### *.bin, *.raw
-These are binary dumps of the 768 (32*24) character bytes only. They are not suitable for direct blitting into a d-file. It are not advisable to blit this to the d-file as _bad things_ are be happening. You must [pay the toll to the troll](https://www.youtube.com/watch?v=Ufu-00KepLE).
+These are binary dumps of the 768 (32*24) character bytes only. It are not advisable to blit this data to the d-file directly as _bad things_ are be happening. You must [pay the toll to the troll](https://www.youtube.com/watch?v=Ufu-00KepLE).
 
 #### *.dfile
 You can blit this one to the d-file directly. It is a binary dump of the entire d-file, newlines and all.
