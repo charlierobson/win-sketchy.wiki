@@ -48,3 +48,13 @@ A total of four pages are available to use. Flip between them with the buttons o
   * Loads data into the current screen. See [[file-formats]].
 * SAVE
   * Saves the current screen. See [[file-formats]].
+* UNDO
+  * Undoes the last draw operation. Be careful, it's very much work in progress.
+
+### Hidden features
+* You can drag and drop:
+  * known file types onto the drawing area to load them.
+  * 'Font' files, which are txt/asm format character definitions. It will overwrite the character set starting at character 0, up to however many glyphs you have defined.
+* Ctrl-click:
+  * a charater cell to select that character for drawing
+  * the SAVE button to immediately save the file back to where it came from.
