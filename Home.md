@@ -54,7 +54,7 @@ A total of four pages are available to use. Flip between them with the buttons o
 ### Hidden features
 * You can drag and drop:
   * known file types onto the drawing area to load them.
-  * 'Font' files, which are txt/asm format character definitions. It will overwrite the character set starting at character 0, up to however many glyphs you have defined.
+  * 'Font' (*.fnt) files, which are txt/asm format character definitions. It will overwrite the character set starting at character 0, up to however many glyphs you have defined. See [[file-formats]]
 * Ctrl-click:
-  * a charater cell to select that character for drawing
+  * a character cell to select that character for drawing
   * the SAVE button to immediately save the file back to where it came from.
