@@ -1,8 +1,11 @@
 ### Sketchy file formats
-_sketchy_ supports a number of file formats for the saving and the loading. [The V1.4 release](https://github.com/charlierobson/win-sketchy/releases/tag/V1.4) contains a zip with examples of each format.
+_sketchy_ supports a number of file formats for the saving and the loading. [The V1.4 release](https://github.com/charlierobson/win-sketchy/releases/tag/V1.4) onwards contains a zip with examples of each format.
 
 #### *.asm, *.txt
 For assembling into your project. They include the newline bytes so that it can be copied/blitted into the d-file directly. The newlines are aligned for easy editing if they aren't required. See the example below.
+
+#### *.fnt
+Related to the text format above, these files contain glyph data which will overwrite the default character set starting at character 0.
 
 #### *.bin, *.raw
 These are binary dumps of the 768 (32*24) character bytes only. It are not advisable to blit this data to the d-file directly as _bad things_ are be happening. You must [pay the toll to the troll](https://www.youtube.com/watch?v=Ufu-00KepLE).
@@ -37,4 +40,42 @@ You can blit this one to the d-file directly. It is a binary dump of the entire 
 	.byte	$76,$80,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$08,$80
 	.byte	$76,$84,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$80,$07
 	.byte	$76
+```
+##### FNT example
+```
+	.byte	$00		; '        '
+	.byte	$00		; '        '
+	.byte	$00		; '        '
+	.byte	$00		; '        '
+	.byte	$00		; '        '
+	.byte	$00		; '        '
+	.byte	$00		; '        '
+	.byte	$00		; '        '
+
+	.byte	$00		; '        '
+	.byte	$00		; '        '
+	.byte	$38		; '  ###   '
+	.byte	$7e		; ' ###### '
+	.byte	$ff		; '########'
+	.byte	$ff		; '########'
+	.byte	$7e		; ' ###### '
+	.byte	$38		; '  ###   '
+
+	.byte	$00		; '        '
+	.byte	$00		; '        '
+	.byte	$00		; '        '
+	.byte	$00		; '        '
+	.byte	$08		; '    #   '
+	.byte	$14		; '   # #  '
+	.byte	$2a		; '  # # # '
+	.byte	$55		; ' # # # #'
+
+	.byte	$18		; '   ##   '
+	.byte	$7e		; ' ###### '
+	.byte	$18		; '   ##   '
+	.byte	$7e		; ' ###### '
+	.byte	$7e		; ' ###### '
+	.byte	$7e		; ' ###### '
+	.byte	$3c		; '  ####  '
+	.byte	$24		; '  #  #  '
 ```
